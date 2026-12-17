@@ -18,9 +18,6 @@ class Solution:
         # Formula: max(0, z) element-wise
 
         # if its negative return 0
-        z_lst = z.tolist()
-        res = []
-        for ele in z_lst:
-            res.append(max(0., ele))
-        return np.asarray(res)
+        res = [max(0., z_scalar) for z_scalar in z.tolist()]
+        return res
         
